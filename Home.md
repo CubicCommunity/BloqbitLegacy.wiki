@@ -32,13 +32,13 @@ npm install
 4. Define environment variables
 You can do this by creating a `.env` file in the root folder of the program.
 
-| Variable              | Description                                                       | Required  |
-|:---------------------:|-------------------------------------------------------------------|:---------:|
-| **`MAIN_TOKEN`**      | Token for the bot of the Discord application you will utilize.    | **`Yes`** |
-| **`MAIN_LOG_WH`**     | URL for the webhook used to log important bot events.             | **`Yes`** |
-| **`MONGO_URI`**       | URI to access your [MongoDB](https://www.mongodb.com/) database.  | **`Yes`** |
-| `MAIN_SECRET`         | The application's secret.                                         | `No`      |
-| `AI_TOKEN`            | [Groqcloud](https://www.groq.com/groqcloud/) API token.           | `No`      |
+| Variable              | Description                                                               | Required  |
+|:---------------------:|---------------------------------------------------------------------------|:---------:|
+| **`MAIN_TOKEN`**      | Token for the bot clientof the Discord application you will utilize.      | **`Yes`** |
+| **`MAIN_LOG_WH`**     | URL for the webhook used to log important bot events.                     | **`Yes`** |
+| **`MONGO_URI`**       | URI to access your [MongoDB](https://www.mongodb.com/) database.          | **`Yes`** |
+| `MAIN_SECRET`         | The Discord bot client's secret.                                          | `No`      |
+| `AI_TOKEN`            | [Groqcloud](https://www.groq.com/groqcloud/) API token.                   | `No`      |
 
 > [!NOTE]
 > Some variables have a testing counterpart, where they access a dummy model just for testing.
