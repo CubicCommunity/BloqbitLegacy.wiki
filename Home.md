@@ -57,18 +57,15 @@ npm start
 ---
 
 ### Deployment
-###### Set up your own server instance of Bloqbit!
 **[🔌 Get the eggs](https://www.github.com/CubicCommunity/bloqbit-eggs/)**
 
 ### Changelog
-###### What's new?!
 **[📜 View the latest updates and patches](../../Bloqbit/blob/public/changelog.md)**
 
 ### Issues
-###### What's wrong?!
 **[⚠️ Report a problem with the bot](../../Bloqbit/issues/)**
 
 ---
 
 ### Developers
-###### This program is developed and maintained by **[Cubic Studios](https://www.cubicstudios.xyz/)**, and members and collaborators of the [<img src="https://i.imgur.com/aHMYUwn.png" width="15" alt="Bloqbit logo" /> Bloqbit](https://bloqbit.cubicstudios.xyz/) team.
+This program is developed and maintained by **[Cubic Studios](https://www.cubicstudios.xyz/)**, and members and collaborators of the [<img src="https://i.imgur.com/aHMYUwn.png" width="15" alt="Bloqbit logo" /> Bloqbit](https://bloqbit.cubicstudios.xyz/) team.
